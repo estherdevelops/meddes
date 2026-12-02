@@ -9,9 +9,10 @@ body {
   color: #212522;
   background: #FAF6EE;
 }
-/* 
-h1, h2 { font-weight: 700; color: #1E4D39; }
-.button { font-weight: 500; background: #C48A30; } */
+
+i {
+    color: #1e4d39;
+}
 
 nav {
     display: flex;
@@ -111,33 +112,32 @@ nav > .logo {
     border-radius: 100%;
 }
 
-#about {
+.step {
     background-color: #1e4d39;
     text-align: center;
     color: #ffffff;
     padding: 20px 0;
 }
 
-#about p {
+.step p {
     color: #5f6962;
 }
 
-#about > .about-grid {
+.step > .step-grid {
     display: flex;
     justify-content: center;
     gap: 20px;
 }
 
-.about-grid a {
+.step-grid a {
     text-decoration: none;
     color: #212522;    
 }
 
-.about-grid .box {
+.step-grid .box {
     background-color: #ffffff;
-    border-radius: 20px;
+    border-radius: 10px;
     padding: 8px 20px;
-     
 }
 
 
