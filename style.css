@@ -1,0 +1,149 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #212522;
+  background: #FAF6EE;
+}
+/* 
+h1, h2 { font-weight: 700; color: #1E4D39; }
+.button { font-weight: 500; background: #C48A30; } */
+
+nav {
+    display: flex;
+    background-color: #ffffff;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+
+nav > .logo {
+    display: flex;
+    align-items: center;
+    color: #1e4d39;
+    font-weight: bolder;
+} 
+
+.logo img {
+    border-radius: 10px;
+}
+
+.navbar  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    list-style: none;
+    color: #212522;
+    font-weight: 500;
+}
+
+.nav-links ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.button {
+    background-color: #c48a30;
+    border-radius: 20px;
+    padding: 5px 20px;
+}
+
+.button a {
+    color: #ffffff;
+}
+
+#hero {
+    background-image: url(./images/back-frozen.jpg);
+    padding: 20px 40px;
+    background-color: #FAF6EE;
+    display: flex;
+    gap: 300px;
+}
+
+.hero-text {
+    width:45%;
+}
+
+.hero-text  span  {
+    color: #c48a30;
+}
+
+.hero-text p {
+    margin-top: 20px;
+    color: #5f6962;
+    font-weight: normal;
+}
+
+#hero .btn {
+    border-radius: 10px;
+    padding-top: 60px;
+}
+
+#hero .btn > a {
+    text-decoration: none;
+    padding: 8px 20px;
+}
+
+#hero .btn a:first-child {
+    background-color: #1e4d39;
+    color: #ffffff;
+    border-radius: 20px;
+
+}
+
+#hero .btn a:last-child {
+    background-color: transparent;
+    color: #1e4d39;
+    border: 1px #1e4d39 solid;
+    border-radius: 20px;
+}
+
+.hero-img img {
+    border-radius: 100%;
+}
+
+#about {
+    background-color: #1e4d39;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+#about p {
+    color: #5f6962;
+}
+
+#about > .about-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-grid a {
+    text-decoration: none;
+    color: #212522;    
+}
+
+.about-grid .box {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 8px 20px;
+     
+}
+
+
+
+
+
+
+
+
