@@ -5,9 +5,9 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  color: #212522;
-  background: #FAF6EE;
+    font-family: "Playwrite AU SA Guides", cursive;
+    color: #212522;
+    background: #FAF6EE;
 }
 
 section {
@@ -68,10 +68,9 @@ nav > .logo {
 
 #hero {
     background-image: url(./images/back-frozen.jpg);
-    padding: 20px 40px;
-    background-color: #FAF6EE;
-    display: flex;
-    gap: 300px;
+    background-color: #e8efe8;
+    background-size: cover;
+
 }
 
 .hero-text {
@@ -112,10 +111,6 @@ nav > .logo {
     border-radius: 20px;
 }
 
-.hero-img img {
-    border-radius: 100%;
-}
-
 .step {
     background-color: #1e4d39;
     text-align: center;
@@ -148,7 +143,6 @@ nav > .logo {
     text-align: center;
     background-color: #FAF6EE;
 }
-
 
 .product-text > h2 {
     color: #1e4d39;
@@ -199,8 +193,7 @@ nav > .logo {
 }
 
 .about-text {
-    width: 50%;
-    font-family: "Playwrite AU SA Guides", cursive;
+    width: 100%;
 }
 
 .about-text h2 {
@@ -290,21 +283,6 @@ nav > .logo {
 
     nav {
         padding: 10px 24px;
-    }
-
-    #hero {
-        gap: 40px;
-        align-items: center;
-    }
-
-    .hero-text {
-        width: 55%;
-    }
-
-    .hero-img img {
-        width: 260px;
-        height: 260px;
-        object-fit: cover;
     }
 
     .product-grid,
@@ -408,10 +386,8 @@ nav > .logo {
     }
 
     #hero {
-        flex-direction: column;
-        gap: 24px;
         padding: 32px 16px;
-        text-align: center;
+        /* text-align: center; */
     }
 
     .hero-text {
@@ -424,13 +400,6 @@ nav > .logo {
         flex-wrap: wrap;
         gap: 12px;
         padding-top: 28px;
-    }
-
-    .hero-img img,
-    .about-image img {
-        width: min(260px, 80vw);
-        height: auto;
-        object-fit: cover;
     }
 
     .step > .step-grid,
@@ -461,12 +430,6 @@ nav > .logo {
         height: auto;
     }
 
-    #about {
-        flex-direction: column;
-        gap: 24px;
-        text-align: center;
-    }
-
     .about-text {
         width: 100%;
     }
@@ -474,7 +437,6 @@ nav > .logo {
     .about-text span {
         display: inline-block;
         margin: 16px 0 0;
-        line-height: 1.5;
     }
 }
 
@@ -518,7 +480,8 @@ nav > .logo {
 
     .product-grid,
     .customer-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
     }
 
     .customer-grid .two > h5,
@@ -526,13 +489,16 @@ nav > .logo {
     .customer-grid .one > h6,
     .customer-grid .one p {
         padding-left: 0;
-        text-align: center;
     }
 
     .order-grid .box {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
         gap: 10px;
+    }
+
+    .order-grid {
+        justify-content: center;
     }
 }
 
