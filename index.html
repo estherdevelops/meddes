@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -19,10 +20,13 @@
             <img src="./images/logo1.jpeg" alt="logo" style="width: 30px; height: 30px;">
             <p>MEDDES AGRO VENTURES</p>
         </div>
-        <div class="navbar">
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="navbar" id="primary-navigation">
             <div class="nav-links">
                 <ul>
-                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#hero">HOME</a></li>
                     <li><a href="#about">ABOUT</a></li>
                     <li><a href="#products">PRODUCTS</a></li>
                     <li><a href="#contact">CONTACT</a></li>
@@ -34,6 +38,7 @@
 
         </div>
     </nav>
+    <button class="sidebar-overlay" type="button" aria-label="Close navigation" tabindex="-1"></button>
 
     <section id="hero">
         <div class="hero-text">
