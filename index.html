@@ -267,6 +267,7 @@
             <div id="review-list" class="review-list-items" aria-live="polite">
                 <p class="review-empty">No reviews yet. Be the first to share your experience.</p>
             </div>
+            <button class="show-reviews" id="show-more-reviews" type="button" hidden>Show more reviews</button>
         </div>
     </section>
 
@@ -312,27 +313,20 @@
             </div>
 
             <div class="contact-form">
-                <form action="POST">
-                    <label for="fullname">
-                        <input type="text" name="fullname" placeholder="Enter your fullname" required>
+                <form action="mailto:meddesagroventures@gmail.com" method="post" enctype="text/plain">
+                    <label for="fullname">Your name
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
                     </label>
-                    <br><br>
-
-                    <label for="email">
-                        <input type="text" name="email" placeholder="Phone or Email"required>
+                    <label for="email">Phone or email
+                        <input type="text" id="email" name="email" placeholder="How can we reach you?" required>
                     </label>
-
-                    <br><br>
-                    <label for="text">
-                        <input type="text" name="message" placeholder="What will you like to order?"required>
+                    <label for="message">What would you like to order?
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us what you need" required></textarea>
                     </label>
-                    
-
-                    <br><br>
-                    <!-- <button type="submit">Send Message</button> -->
-                     <a href="mailto: meddesagroventures@gmail.com">Send Message</a>
-
-
+                    <button class="contact-submit" type="submit">
+                        <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                        Send Message
+                    </button>
                 </form>
             </div>
         </div>

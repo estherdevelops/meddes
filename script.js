@@ -56,8 +56,19 @@ if (reviewForm) {
     const identityFields = document.querySelector("#identity-fields");
     const reviewStatus = document.querySelector("#review-status");
     const reviewList = document.querySelector("#review-list");
+    const showMoreReviews = document.querySelector("#show-more-reviews");
     const reviewsStorageKey = "meddes-customer-reviews";
     let reviews = [];
+    let showAllReviews = false;
+
+    function updateReviewVisibility() {
+        const cards = reviewList.querySelectorAll(".review-card");
+        cards.forEach((card, index) => {
+            card.hidden = !showAllReviews && index >= 3;
+        });
+        showMoreReviews.hidden = cards.length <= 3;
+        showMoreReviews.textContent = showAllReviews ? "Show fewer reviews" : "Show more reviews";
+    }
 
     function renderReview(review) {
         const card = document.createElement("article");
@@ -107,10 +118,16 @@ if (reviewForm) {
         if (reviewList.querySelector(".review-card")) {
             reviewList.querySelector(".review-empty").remove();
         }
+        updateReviewVisibility();
     } catch (error) {
         console.error("Could not load saved reviews.", error);
         reviewStatus.textContent = "Saved reviews could not be loaded in this browser.";
     }
+
+    showMoreReviews.addEventListener("click", () => {
+        showAllReviews = !showAllReviews;
+        updateReviewVisibility();
+    });
 
     ratingInputs.forEach((ratingInput) => {
         ratingInput.addEventListener("change", () => {
@@ -159,6 +176,7 @@ if (reviewForm) {
             reviewList.querySelector(".review-empty").remove();
         }
         renderReview(review);
+        updateReviewVisibility();
         reviewForm.reset();
         improvementFields.hidden = true;
         identityFields.hidden = false;
