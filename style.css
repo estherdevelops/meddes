@@ -160,7 +160,7 @@ nav > .logo {
 }
 
 .card {
-    background-color: #ffffff;
+    background-color:#FAF6EE;
     border-radius: 10px;
     color: #212522;
     padding: 10px 0;
@@ -173,7 +173,7 @@ nav > .logo {
 
 .card h6{
     background-color: #e8efe8;
-    color: #1e4d39;
+    color: #c48a30;
     border-radius: 20px;
     padding: 8px 10px;
 }
@@ -775,6 +775,7 @@ nav > .logo {
 
     .hero-text h1 {
         font-size: 30px;
+        width: 70%;
     }
 
     .hero-text p {
