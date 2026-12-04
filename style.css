@@ -208,6 +208,15 @@ nav > .logo {
     border-radius: 20px;
 }
 
+.about-text a {
+    background-color: #1e4d39;
+    color: #e8efe8;
+    border-radius: 20px;
+    padding: 5px 20px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
 #order {
     background-color: #1e4d39;
     text-align: center;
@@ -274,6 +283,68 @@ nav > .logo {
 .sidebar-overlay {
     display: none;
 }
+
+#contact {
+    background-color: #1e4d39;
+    color: #e8efe8;
+}
+
+.contact-text{
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    gap: 40%;
+}
+
+input {
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: #e8efe8;
+    width: 500px;
+}
+
+input[name="message"] {
+    margin-top: 10px;
+    height: 100px;
+}
+
+.contact-form button{
+    background-color: #1e4d39;
+    color: #e8efe8;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.top  {
+    display: flex;
+    align-items: center;
+    gap: 50%;
+}
+
+.nav a {
+    text-decoration: none;
+    list-style: none;
+    color: #212522;
+    font-weight: 500;
+}
+
+.nav ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.bot {
+    text-align: center;
+}
+
+
+
+
 
 /* Responsive breakpoints */
 @media (max-width: 1024px) {
@@ -435,7 +506,7 @@ nav > .logo {
     }
 
     .about-text span {
-        display: inline-block;
+        display: block;
         margin: 16px 0 0;
     }
 }
@@ -499,6 +570,44 @@ nav > .logo {
 
     .order-grid {
         justify-content: center;
+    }
+
+        
+    #contact {
+        background-color: #1e4d39;
+        color: #e8efe8;
+    }
+
+    .contact-text{
+        text-align: center;
+    }
+
+    .main {
+        flex-direction: column;
+        gap: 40%;
+    }
+
+    input {
+        padding: 8px 10px;
+        border-radius: 10px;
+        background-color: #e8efe8;
+        width: 350px;
+    }
+
+    .top  {
+        display: flex;
+        align-items: center;
+        gap: 10%;
+    }
+
+    .nav ul{
+        display: flex;
+        gap: 5px;
+    }
+
+    .bot {
+        text-align: left;
+        width: 100%;
     }
 }
 
