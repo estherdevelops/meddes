@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: "Playwrite AU SA Guides", cursive;
+    font-family: "Cosmic Sans", cursive;
     color: #212522;
     background: #FAF6EE;
 }
@@ -264,19 +264,179 @@ nav > .logo {
     color: #5f6962;
 }
 
-.customer-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-    padding-top: 20px;
+.review-form {
+    max-width: 620px;
+    margin: 24px auto 0;
+    padding: 28px;
+    border-radius: 16px;
+    background: #ffffff;
+    text-align: left;
 }
 
-.customer-grid .two > h5,
-.customer-grid .two > p,
-.customer-grid .one > h6,
-.customer-grid .one p {
+.rating-field {
+    border: 0;
+    text-align: center;
+}
+
+.rating-field legend {
+    width: 100%;
+    margin-bottom: 14px;
+    color: #212522;
+    font-weight: 700;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.star-rating input {
+    position: absolute;
+    opacity: 0;
+}
+
+.star-rating label {
+    cursor: pointer;
+    padding: 4px;
+    color: #cbd4ce;
+    font-size: 30px;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label,
+.star-rating label.is-selected {
+    color: #c48a30;
+}
+
+.star-rating input:focus-visible + label {
+    outline: 2px solid #1e4d39;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.review-form label {
+    display: block;
+    margin: 16px 0 6px;
+    color: #212522;
+    font-weight: 500;
+}
+
+.review-form label span {
+    color: #5f6962;
+    font-size: 13px;
+}
+
+.review-form input[type="text"],
+.review-form textarea {
+    width: 100%;
+    border: 1px solid #ccd5cf;
+    border-radius: 8px;
+    padding: 11px 12px;
+    background: #fafcfb;
+    color: #212522;
+    font: inherit;
+}
+
+.review-form textarea {
+    resize: vertical;
+}
+
+.anonymous-option {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+}
+
+.anonymous-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #1e4d39;
+}
+
+.identity-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+}
+
+.identity-fields[hidden] {
+    display: none;
+}
+
+.review-submit {
+    width: 100%;
+    margin-top: 22px;
+    border: 0;
+    border-radius: 20px;
+    padding: 11px 20px;
+    background: #1e4d39;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+}
+
+.review-status {
+    min-height: 20px;
+    margin-top: 12px;
+    color: #1e4d39;
+    text-align: center;
+}
+
+.review-list {
+    max-width: 900px;
+    margin: 36px auto 0;
     text-align: left;
-    padding-left: 30px;
+}
+
+.review-list h3 {
+    margin-bottom: 16px;
+    color: #1e4d39;
+    text-align: center;
+}
+
+.review-list-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px;
+}
+
+.review-card {
+    padding: 18px;
+    border-radius: 12px;
+    background: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+.review-card p + p {
+    margin-top: 8px;
+}
+
+.review-card-stars {
+    color: #c48a30;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.review-card-reviewer {
+    color: #1e4d39;
+    font-weight: 700;
+}
+
+.review-empty {
+    grid-column: 1 / -1;
+    color: #5f6962;
+    text-align: center;
+}
+
+.tabs a {
+    display: inline-block;
+    margin: 8px;
+}
+
+.tabs a i {
+    color: #ffffff;
+    font-size: 24px;
 }
 
 .menu-toggle,

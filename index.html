@@ -211,96 +211,63 @@
 
     </section>
 
-    <section class="customer">
-
+    <section class="customer" id="reviews">
         <div class="customer-text">
-            
-            <h2>CUSTOMER REVIEWS</h2>
-            <p>Trusted by Families & Businesses</p>
+            <h2>RATE YOUR EXPERIENCE</h2>
+            <p>Your feedback helps us serve you better.</p>
         </div>
 
-        <div class="customer-grid">
-            
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
+        <form class="review-form" id="review-form">
+            <fieldset class="rating-field">
+                <legend>How would you rate Meddes Agro Ventures?</legend>
+                <div class="star-rating" aria-label="Rate your experience from 1 to 5 stars">
+                    <input type="radio" id="star-5" name="rating" value="5" required>
+                    <label for="star-5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                    <input type="radio" id="star-4" name="rating" value="4">
+                    <label for="star-4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                    <input type="radio" id="star-3" name="rating" value="3">
+                    <label for="star-3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                    <input type="radio" id="star-2" name="rating" value="2">
+                    <label for="star-2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                    <input type="radio" id="star-1" name="rating" value="1">
+                    <label for="star-1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                </div>
+            </fieldset>
+
+            <div class="improvement-fields" id="improvement-fields" hidden>
+                <label for="review-reason">What went wrong? <span>(required)</span></label>
+                <textarea id="review-reason" name="reason" rows="4" placeholder="Tell us what disappointed you"></textarea>
+
+                <label for="review-advice">How can we improve? <span>(required)</span></label>
+                <textarea id="review-advice" name="advice" rows="4" placeholder="Your advice is welcome"></textarea>
             </div>
 
-        </div>
+            <label class="anonymous-option">
+                <input type="checkbox" id="stay-anonymous" name="anonymous">
+                Submit anonymously
+            </label>
 
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
+            <div class="identity-fields" id="identity-fields">
+                <div>
+                    <label for="review-name">Your name <span>(optional)</span></label>
+                    <input type="text" id="review-name" name="name" placeholder="Name">
+                </div>
+                <div>
+                    <label for="review-address">Your address <span>(optional)</span></label>
+                    <input type="text" id="review-address" name="address" placeholder="Town or address">
+                </div>
             </div>
 
-        </div>
+            <button class="review-submit" type="submit">Submit Review</button>
+            <p class="review-status" id="review-status" role="status" aria-live="polite"></p>
+        </form>
 
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
+        <div class="review-list">
+            <h3>Recent Reviews</h3>
+            <div id="review-list" class="review-list-items" aria-live="polite">
+                <p class="review-empty">No reviews yet. Be the first to share your experience.</p>
             </div>
-
         </div>
-
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
-            </div>
-
-        </div>
-
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
-            </div>
-
-        </div>
-
-        <div class="one">
-            <h6>⭐⭐⭐⭐⭐</h6>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur, minus veniam voluptatum vero labore obcaecati?
-            </p>
-            
-            <div class="two">
-                <h5>Jessica</h5>
-                <p>Lagos</p>
-            </div>
-
-        </div>
-        </div>
-
-
     </section>
 
     <section id="contact">
@@ -334,10 +301,10 @@
                 </div>
                 <div class="tabs">
                     <p>
-                        <a href="https://www.instagram.com/meddesagroventures?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.youtube.com/@MeddesAgroVentures"><i class="fa-brands fa-youtube"></i></a>
-                        <a href="https://www.tiktok.com/@meddes.agro.ventu?_r=1&_t=ZS-9Bv0oQHxPXu" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="https://www.threads.com/@meddesagroventures"><i class="fa-brands fa-threads"></i></a>
+                        <a href="https://www.instagram.com/meddesagroventures?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@MeddesAgroVentures" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/@meddes.agro.ventu?_r=1&_t=ZS-9Bv0oQHxPXu" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.threads.com/@meddesagroventures" aria-label="Threads"><i class="fa-brands fa-threads" aria-hidden="true"></i></a>
                     </p>
 
                 </div>
@@ -362,7 +329,8 @@
                     
 
                     <br><br>
-                    <button type="submit">Send Message</button>
+                    <!-- <button type="submit">Send Message</button> -->
+                     <a href="mailto: meddesagroventures@gmail.com">Send Message</a>
 
 
                 </form>
